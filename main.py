@@ -9,9 +9,9 @@ bot = commands.Bot(command_prefix=".", self_bot=True)
 
 # ==================== CẤU HÌNH THÔNG TIN SỬ DỤNG ====================
 # Điền Token, ID phòng và ID của bạn vào đây
-TOKEN = "ĐIỀN_TOKEN_DISCORD_CỦA_BẠN"
-TARGET_CHANNEL_ID = 123456789012345678  # ID phòng voice muốn treo
-OWNER_ID = 987654321098765432           # ID tài khoản của bạn để ra lệnh từ xa
+TOKEN = "MTMxODQ1MzQwNjk3Mjc3MjQzNA.Gc_HgD._8hQZRjPN2dMxaaJvdmv83agEVQqSGmEq3MGik"
+TARGET_CHANNEL_ID = 1507945593065046266  # ID phòng voice muốn treo
+OWNER_ID = 1318453406972772434           # ID tài khoản của bạn để ra lệnh từ xa
 # ====================================================================
 
 current_vc = None
